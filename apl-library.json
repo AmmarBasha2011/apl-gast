@@ -1,0 +1,20 @@
+{
+  "name": "gast",
+  "package": "gast",
+  "version": "1.0.0",
+  "title": "مكتبة gast — مكتبة gast للغة APL للغة APL",
+  "description": "مكتبة gast للغة APL. كلمات عربية للغة APL تلف حزمة gast.",
+  "entry": "gast_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gast"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gast"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gast"
+}
